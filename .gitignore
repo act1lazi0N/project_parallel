@@ -1,0 +1,51 @@
+# =========================
+# .NET / C#
+# =========================
+backend/**/bin/
+backend/**/obj/
+backend/**/*.user
+backend/**/*.suo
+backend/**/.vs/
+
+# =========================
+# Node / Next.js
+# =========================
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/.env*.local
+
+# =========================
+# Docker
+# =========================
+**/docker-compose.override.yml
+
+# =========================
+# IDE / OS
+# =========================
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+
+# =========================
+# Environment / Secrets
+# =========================
+*.env
+.env.local
+.env.*.local
+
+# =========================
+# Agent files
+# =========================
+.agents/
+.agent/
+_agents/
+_agent/
+AGENTS.md
+CLAUDE.md
